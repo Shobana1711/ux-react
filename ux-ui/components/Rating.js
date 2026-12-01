@@ -19,7 +19,7 @@ export default function HalfRating() {
                   },
                 }}
               >
-                Customer's Feedback
+                Customer&apos;s Feedback
               </Typography>
               <Stack spacing={2} direction="row">
                 <div className="iconstyle">
