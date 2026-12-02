@@ -1,10 +1,11 @@
 import React from "react";
 import Navbar from "@/components/Navbar";
-import "../styles/app.css";
+import GlobalCss from "@/components/GlobalCss";
 
 function MyApp({ Component, pageProps }) {
   return (
     <>
+      <GlobalCss />
       <Navbar />
       <Component {...pageProps} />
     </>
