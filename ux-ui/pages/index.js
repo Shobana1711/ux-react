@@ -112,14 +112,14 @@ export default function App() {
             <Box height={20} />
             <Grid container spacing={2}>
               <Grid item xs={8}>
-                <Card sx={{ height: 60 + "vh" }}>
+                <Card sx={{ minHeight: 60 + "vh" }}>
                   <CardContent>
                     <Barchart />
                   </CardContent>
                 </Card>
               </Grid>
               <Grid item xs={4}>
-                <Card sx={{ height: 60 + "vh" }}>
+                <Card sx={{ minHeight: 60 + "vh" }}>
                   <CardContent>
                     <div className="paddingall">
                       <span className="pricetitle">Popular Products</span>
@@ -132,13 +132,13 @@ export default function App() {
             <Box height={20} />
             <Grid container spacing={2}>
               <Grid item xs={8}>
-                <Card sx={{ height: 80 + "vh" }}>
+                <Card sx={{ minHeight: 80 + "vh" }}>
                   <CardContent><Table />
                   </CardContent>
                 </Card>
               </Grid>
               <Grid item xs={4}>
-                <Card sx={{ height: 80 + "vh" }}>
+                <Card sx={{ minHeight: 80 + "vh" }}>
                   <CardContent>
                     <Rating />
                   </CardContent>
